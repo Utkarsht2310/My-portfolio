@@ -459,7 +459,7 @@ const experience = {
   title: "Experience",
   subtitle: "Work, Internship and Volunteership",
   description:
-    "I have worked as a Data Science Intern at Onelogica, where I performed end-to-end ETL, built forecasting models like ARIMA and XGBoost, and developed interactive dashboards for business insights.I also worked as a Web Developer Intern at Devtern, building responsive web applications and optimizing UI performance",
+    "I have worked as a Data Science Intern at Onelogica, where I performI am currently working as an Associate System Engineer at IBM, gaining experience in enterprise application development, backend programming, database operations, and SAP ABAP. Previously, I worked as a Data Science Intern at OneLogica, where I developed forecasting models using ARIMA and XGBoost, performed end-to-end ETL, experimented with text-to-speech models, and built AI-powered web-scraping chatbots. I have hands-on experience in Python, Django, Flask, REST APIs, and LLM integration.ed end-to-end ETL, built forecasting models like ARIMA and XGBoost, and developed interactive dashboards for business insights.I also worked as a Web Developer Intern at Devtern, building responsive web applications and optimizing UI performance",
   header_image_path: "experience.svg",
 
 
