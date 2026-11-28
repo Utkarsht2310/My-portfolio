@@ -461,87 +461,93 @@ const experience = {
   description:
     "I have worked as a Data Science Intern at Onelogica, where I performed end-to-end ETL, built forecasting models like ARIMA and XGBoost, and developed interactive dashboards for business insights.I also worked as a Web Developer Intern at Devtern, building responsive web applications and optimizing UI performance",
   header_image_path: "experience.svg",
-  sections: [
-    // {
-    //   title: "Work",
-    //   work: true,
-    //   experiences: [
-    //     {
-    //       title: "Machine Learning Engineer",
-    //       company: "TikTok Inc.",
-    //       company_url: "https://www.tiktok.com/en/",
-    //       logo_path: "tiktok_logo.png",
-    //       duration: "June 2023 - Present",
-    //       location: "San Jose, CA, USA",
-    //       description:
-    //         "Improving ads ranking models on the core TikTok product. Experience working on modeling two-tower architectures like DeepFM, Wide & deep learning, etc. Working on Large Language Models (LLM) pretraining and Large Multi-modal Model (LMM) finetuning strategies.",
-    //       color: "#000000",
-    //     },
-    //     {
-    //       title: "Associate AI Engineer",
-    //       company: "Legato Health Technology",
-    //       company_url: "https://legatohealthtech.com/",
-    //       logo_path: "legato_logo.png",
-    //       duration: "June 2020 - Aug 2021",
-    //       location: "Hyderabad, Telangana",
-    //       description:
-    //         "I am working on automating healthcare products. The projects involve automation for process improvements and for significantly enhancing the profits. I am currently working on Cancer Survival and Reoccurence Prediction. Our goal is to make AI system which scales and removes doctor dependency as much as possible.",
-    //       color: "#0879bf",
-    //     },
-    //     {
-    //       title: "Android and ML Developer",
-    //       company: "Muffito Incorporation",
-    //       company_url: "https://www.linkedin.com/company/muffito-inc/about/",
-    //       logo_path: "muffito_logo.png",
-    //       duration: "May 2018 - Oct 2018",
-    //       location: "Pune, Maharashtra",
-    //       description:
-    //         "I have created complete Android Application for locating Pub, Bar and beverage shops around you. I have also worked on implementation of algorithms for Face Detection, Text extraction from Image. I was involved in a team for creating complete software architecure of mobile and web application as well as admin panel for company.",
-    //       color: "#9b1578",
-    //     },
-    //     {
-    //       title: "Android Developer",
-    //       company: "FreeCopy Pvt. Ltd.",
-    //       company_url: "https://www.linkedin.com/company/freecopy/about/",
-    //       logo_path: "freecopy_logo.png",
-    //       duration: "Nov 2017 - Dec 2017",
-    //       location: "Ahmedabad, Gujarat",
-    //       description:
-    //         "FreeCopy is the Start up from Indian Institute of Management, Ahmedabad. I have changed the integration of the whole app from Google to Firebase. I learnt the efﬁcient ways of Data communications like Retroﬁt, Eventbus etc. I experienced the real time start up. I learnt the Design thinking of UI on perspective of People.",
-    //       color: "#fc1f20",
-    //     },
-    //   ],
-    // },
-    {
-      title: "Internships",
-      experiences: [
-        {
-          title: "Data Science Intern",
-          company: "Onelogica.",
-          company_url: "https://www.onelogica.com/",
-          logo_path: "onelogica.png",
-          duration: "DEC 2024 - MAR 2025",
-          location: "Greater Noida, Uttar Pradesh",
-          description:
-            "Performed comprehensive data extraction, transformation, and loading (ETL) processes, followed by in-depth data analysis and the creation of interactive dashboards for actionable insights. Built and evaluated prediction models using advanced forecasting techniques such as ARIMA, XGBoost, and other machine learning algorithms on realworld datasets.",
-          color: "#000000",
-        },
-        {
-          title: "Web Developer Intern",
-          company: "Devtern.",
-          company_url: "https://www.devtern.com/",
-          logo_path: "devtern.png",
-          duration: "JUL 2024 - AUG 2024",
-          location: "Virtual",
-          description:
-            "Developed an e-commerce platform using JavaScript, HTML, and CSS. Collaborated with team members tooptimize UI performance and ensure seamless system interactions. Designed and deployed a to-do list application and landing page focusing on responsive layouts and efficient user experience..",
-          color: "#f8f6f6",
-        },
 
-      ],
-    },
 
-  ],
+
+sections: [
+  {
+    title: "Work Experience",
+    experiences: [
+      {
+        title: "Associate System Engineer",
+        company: "IBM India Pvt. Ltd.",
+        company_url: "https://www.ibm.com/",
+        logo_path: "IBM-logo.png",
+        duration: "JUN 2026 - PRESENT",
+        location: "Bengaluru, Karnataka",
+        description:
+          "Working on enterprise application development concepts, focusing on backend programming, database operations, and software development practices. Developing proficiency in programming, debugging, and troubleshooting to build and maintain reliable software applications. Applying object-oriented programming, modularization, and database management concepts to enterprise application development, with hands-on exposure to SAP ABAP, Data Dictionary, report development, and enterprise application architecture.",
+        color: "#ffffff",
+      },
+    ],
+  },
+
+  {
+    title: "Internships",
+    experiences: [
+      {
+        title: "Data Science Intern",
+        company: "Onelogica.",
+        company_url: "https://www.onelogica.com/",
+        logo_path: "onelogica.png",
+        duration: "DEC 2024 - MAR 2025",
+        location: "Greater Noida, Uttar Pradesh",
+        description:
+          "Performed comprehensive data extraction, transformation, and loading (ETL) processes, followed by in-depth data analysis and the creation of interactive dashboards for actionable insights. Built and evaluated prediction models using advanced forecasting techniques such as ARIMA, XGBoost, and other machine learning algorithms on real-world datasets.",
+        color: "#000000",
+      },
+      {
+        title: "Web Developer Intern",
+        company: "Devtern.",
+        company_url: "https://www.devtern.com/",
+        logo_path: "devtern.png",
+        duration: "JUL 2024 - AUG 2024",
+        location: "Virtual",
+        description:
+          "Developed an e-commerce platform using JavaScript, HTML, and CSS. Collaborated with team members to optimize UI performance and ensure seamless system interactions. Designed and deployed a to-do list application and landing page focusing on responsive layouts and efficient user experience.",
+        color: "#f8f6f6",
+      },
+    ],
+  },
+],
+
+
+
+
+  // sections: [
+    
+  //   {
+      
+
+  //     title: "Internships",
+  //     experiences: [
+  //       {
+  //         title: "Data Science Intern",
+  //         company: "Onelogica.",
+  //         company_url: "https://www.onelogica.com/",
+  //         logo_path: "onelogica.png",
+  //         duration: "DEC 2024 - MAR 2025",
+  //         location: "Greater Noida, Uttar Pradesh",
+  //         description:
+  //           "Performed comprehensive data extraction, transformation, and loading (ETL) processes, followed by in-depth data analysis and the creation of interactive dashboards for actionable insights. Built and evaluated prediction models using advanced forecasting techniques such as ARIMA, XGBoost, and other machine learning algorithms on realworld datasets.",
+  //         color: "#000000",
+  //       },
+  //       {
+  //         title: "Web Developer Intern",
+  //         company: "Devtern.",
+  //         company_url: "https://www.devtern.com/",
+  //         logo_path: "devtern.png",
+  //         duration: "JUL 2024 - AUG 2024",
+  //         location: "Virtual",
+  //         description:
+  //           "Developed an e-commerce platform using JavaScript, HTML, and CSS. Collaborated with team members tooptimize UI performance and ensure seamless system interactions. Designed and deployed a to-do list application and landing page focusing on responsive layouts and efficient user experience..",
+  //         color: "#f8f6f6",
+  //       },
+
+  //     ],
+  //   },
+
+  // ],
 };
 
 // Projects Page
